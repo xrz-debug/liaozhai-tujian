@@ -3,124 +3,79 @@
   "event_id": "fuyao-keji-daxue",
   "event_title": "福耀科技大学舆论争议",
   "event_description": "曹德旺捐资创办的福耀科技大学引发网络热议，B站相关视频评论区观点分化明显。",
-  "crawl_time": "2026-12-20T07:42:31.273796",
+  "crawl_time": "2026-12-21T08:31:03.762918",
   "videos": [
-    {
-      "aid": 117392613052575,
-      "bvid": "BV1eDpF6mEgb",
-      "title": "张雪峰当初浅谈“福耀科大”，如今再看，他的预判格外清醒！太历害了！",
-      "play": 419703,
-      "author": "酷帅漫画社",
-      "comment_count": 400,
-      "url": "https://www.bilibili.com/video/BV1eDpF6mEgb"
-    },
-    {
-      "aid": 115186023472752,
-      "bvid": "BV1RzHvzFEtf",
-      "title": "《福耀科技大学》福耀大学刚开学就把一群985学生整破防了！",
-      "play": 130184,
-      "author": "暴力蛙纪实",
-      "comment_count": 400,
-      "url": "https://www.bilibili.com/video/BV1RzHvzFEtf"
-    },
     {
       "aid": 117759916710453,
       "bvid": "BV1LfCLzcE55",
       "title": "福耀科技大学单方面毁约教职offer，不打算办下去了吗？",
-      "play": 51539,
+      "play": 53273,
       "author": "芋泥波波818",
       "comment_count": 19,
       "url": "https://www.bilibili.com/video/BV1LfCLzcE55"
     },
     {
+      "aid": 117392613052575,
+      "bvid": "BV1eDpF6mEgb",
+      "title": "张雪峰当初浅谈“福耀科大”，如今再看，他的预判格外清醒！太历害了！",
+      "play": 420126,
+      "author": "酷帅漫画社",
+      "comment_count": 400,
+      "url": "https://www.bilibili.com/video/BV1eDpF6mEgb"
+    },
+    {
       "aid": 117802463664116,
       "bvid": "BV1F3UtzJE9a",
       "title": "如何看待知乎上普遍唱衰福耀科技大学？",
-      "play": 13274,
+      "play": 14467,
       "author": "BOOM2049",
-      "comment_count": 9,
+      "comment_count": 10,
       "url": "https://www.bilibili.com/video/BV1F3UtzJE9a"
-    },
-    {
-      "aid": 117761862798126,
-      "bvid": "BV1HMCJzDEYf",
-      "title": "张雪峰：福耀科技大学，三本都不如，太敢说了。",
-      "play": 23870,
-      "author": "一点点晚风-----",
-      "comment_count": 15,
-      "url": "https://www.bilibili.com/video/BV1HMCJzDEYf"
     },
     {
       "aid": 117788572126360,
       "bvid": "BV1TVUKzBE1o",
       "title": "12月15日，福耀科技大学校长王树国走进成都校园，官宣该校2027年将在川招生。（川观新闻记者 钟帆）",
-      "play": 9481,
+      "play": 9678,
       "author": "川观新闻",
-      "comment_count": 7,
+      "comment_count": 8,
       "url": "https://www.bilibili.com/video/BV1TVUKzBE1o"
+    },
+    {
+      "aid": 115186023472752,
+      "bvid": "BV1RzHvzFEtf",
+      "title": "《福耀科技大学》福耀大学刚开学就把一群985学生整破防了！",
+      "play": 130224,
+      "author": "暴力蛙纪实",
+      "comment_count": 400,
+      "url": "https://www.bilibili.com/video/BV1RzHvzFEtf"
+    },
+    {
+      "aid": 117761862798126,
+      "bvid": "BV1HMCJzDEYf",
+      "title": "张雪峰：福耀科技大学，三本都不如，太敢说了。",
+      "play": 24668,
+      "author": "一点点晚风-----",
+      "comment_count": 16,
+      "url": "https://www.bilibili.com/video/BV1HMCJzDEYf"
+    },
+    {
+      "aid": 117812110559125,
+      "bvid": "BV1ezULzrEvd",
+      "title": "#福耀科技大学 #全英文授课 #自负盈亏",
+      "play": 730,
+      "author": "青衿论",
+      "comment_count": 11,
+      "url": "https://www.bilibili.com/video/BV1ezULzrEvd"
     },
     {
       "aid": 114160834714236,
       "bvid": "BV1mdQzYbER2",
       "title": "对标斯坦福？福耀科技大学 靠谱吗?它是干什么的？适合谁读？",
-      "play": 91960,
+      "play": 91966,
       "author": "北大研哥",
-      "comment_count": 320,
+      "comment_count": 220,
       "url": "https://www.bilibili.com/video/BV1mdQzYbER2"
-    },
-    {
-      "aid": 116260973054937,
-      "bvid": "BV1asAnzqEEQ",
-      "title": "实拍福耀科技大学：居然仅50名学生！",
-      "play": 422534,
-      "author": "小喂的味旅程",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1asAnzqEEQ"
-    },
-    {
-      "aid": 115195804390740,
-      "bvid": "BV1w6p7zbEQA",
-      "title": "【完整版】福耀科技大学开学典礼 王树国校长致辞",
-      "play": 84612,
-      "author": "央视网",
-      "comment_count": 20,
-      "url": "https://www.bilibili.com/video/BV1w6p7zbEQA"
-    },
-    {
-      "aid": 117189491367823,
-      "bvid": "BV1g5th6GEuv",
-      "title": "估计清北生都羡慕死了！福耀科大新生礼包刷屏，开学免费配齐全套家当，单套超1000元",
-      "play": 3507,
-      "author": "一只小鲤娱",
-      "comment_count": 4,
-      "url": "https://www.bilibili.com/video/BV1g5th6GEuv"
-    },
-    {
-      "aid": 115978427963515,
-      "bvid": "BV1YT6wBoEwq",
-      "title": "我孩子能考690，我非常焦虑，我想让他上福耀科技大学",
-      "play": 45440,
-      "author": "山东学姐聊高报",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1YT6wBoEwq"
-    },
-    {
-      "aid": 113826817115633,
-      "bvid": "BV1xic8e9EK4",
-      "title": "福耀科技大学--福州--福建",
-      "play": 641,
-      "author": "公里数123",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1xic8e9EK4"
-    },
-    {
-      "aid": 114211049053729,
-      "bvid": "BV1kwXYYKEdC",
-      "title": "福耀科技大学公布学费和招生人数。",
-      "play": 1409,
-      "author": "岛内小观察",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1kwXYYKEdC"
     },
     {
       "aid": 117597815244629,
@@ -132,73 +87,136 @@
       "url": "https://www.bilibili.com/video/BV15JW26JEuP"
     },
     {
-      "aid": 117173636894133,
-      "bvid": "BV1LGtN6mERF",
-      "title": "福耀科技大学能容纳1点6万人，为什么两年加起来才招了150名学生？",
-      "play": 59436,
-      "author": "杂谈工作室",
+      "aid": 115978427963515,
+      "bvid": "BV1YT6wBoEwq",
+      "title": "我孩子能考690，我非常焦虑，我想让他上福耀科技大学",
+      "play": 45456,
+      "author": "山东学姐聊高报",
       "comment_count": 60,
-      "url": "https://www.bilibili.com/video/BV1LGtN6mERF"
+      "url": "https://www.bilibili.com/video/BV1YT6wBoEwq"
+    },
+    {
+      "aid": 116260973054937,
+      "bvid": "BV1asAnzqEEQ",
+      "title": "实拍福耀科技大学：居然仅50名学生！",
+      "play": 422622,
+      "author": "小喂的味旅程",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1asAnzqEEQ"
+    },
+    {
+      "aid": 115195804390740,
+      "bvid": "BV1w6p7zbEQA",
+      "title": "【完整版】福耀科技大学开学典礼 王树国校长致辞",
+      "play": 84620,
+      "author": "央视网",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1w6p7zbEQA"
+    },
+    {
+      "aid": 115502542291070,
+      "bvid": "BV1kJ2ABFErc",
+      "title": "百亿倾资，新型研究型大学：福耀科技大学",
+      "play": 825,
+      "author": "Top-school",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1kJ2ABFErc"
+    },
+    {
+      "aid": 114746997081311,
+      "bvid": "BV16aK9zQE9F",
+      "title": "我抱了福耀科技大学！！！！",
+      "play": 242521,
+      "author": "东方岳岳",
+      "comment_count": 20,
+      "url": "https://www.bilibili.com/video/BV16aK9zQE9F"
+    },
+    {
+      "aid": 114573017352926,
+      "bvid": "BV1JAj2zREzB",
+      "title": "福耀科技大学首届招生宣传片 梵曲配音",
+      "play": 3815,
+      "author": "梵曲配音",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1JAj2zREzB"
+    },
+    {
+      "aid": 113308602467564,
+      "bvid": "BV1cqmEY7EKL",
+      "title": "福耀科技大学航拍",
+      "play": 4351,
+      "author": "BIN-7叔",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1cqmEY7EKL"
+    },
+    {
+      "aid": 115183473135726,
+      "bvid": "BV1vTH8z1Edc",
+      "title": "福耀科大开学第一课暴击985高校",
+      "play": 970149,
+      "author": "纪事说",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1vTH8z1Edc"
     },
     {
       "aid": 115194026071530,
       "bvid": "BV1papVzEEz8",
       "title": "福耀科技大学第一界新生代表发言，难以想象这含金量有多高",
-      "play": 38893,
+      "play": 38914,
       "author": "账号已注销",
-      "comment_count": 20,
+      "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1papVzEEz8"
     },
     {
-      "aid": 115782872735191,
-      "bvid": "BV1HeBZBfEgb",
-      "title": "福耀科技大学，三本都不如。张雪峰太敢说了。",
-      "play": 564077,
-      "author": "山东学姐聊高报",
+      "aid": 117173636894133,
+      "bvid": "BV1LGtN6mERF",
+      "title": "福耀科技大学能容纳1点6万人，为什么两年加起来才招了150名学生？",
+      "play": 59467,
+      "author": "杂谈工作室",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1HeBZBfEgb"
+      "url": "https://www.bilibili.com/video/BV1LGtN6mERF"
     },
     {
       "aid": 116802910685362,
       "bvid": "BV1UNjR6LEe3",
       "title": "风波升级！福耀科大澄清自负盈亏，曝学生沉默原因，张雪峰说对了",
-      "play": 61311,
+      "play": 61331,
       "author": "乐乐制片厂",
       "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1UNjR6LEe3"
     },
     {
+      "aid": 117817982589069,
+      "bvid": "BV1ogUWzYEMg",
+      "title": "福耀大学香港vs福州",
+      "play": 20,
+      "author": "郑海峰1124",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1ogUWzYEMg"
+    },
+    {
       "aid": 116807709040212,
       "bvid": "BV1BM7t6pE8f",
       "title": "福耀科大澄清自负盈亏争议！学生噤声原因揭秘，张雪峰预言被证实",
-      "play": 301725,
+      "play": 301804,
       "author": "来口西瓜呗",
       "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1BM7t6pE8f"
     },
     {
-      "aid": 114659084476250,
-      "bvid": "BV1agM3z9EBi",
-      "title": "福耀科大暂未获批硕博点，本硕博贯通培养将如何实现？王树国：国际上联合剑桥等顶尖院校，国内与厦大、同济合作。",
-      "play": 135170,
-      "author": "疯言且疯语",
+      "aid": 117715473866656,
+      "bvid": "BV15x1Cz5Eby",
+      "title": "福耀科大建成首条高校芯片生产线，产值可能过百亿！",
+      "play": 695,
+      "author": "模力算-WisebaseHub",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1agM3z9EBi"
-    },
-    {
-      "aid": 117127566592172,
-      "bvid": "BV1bB8c6cEAc",
-      "title": "去往福耀科大的单程车票！是鸿门宴，还是单刀赴会？",
-      "play": 35970,
-      "author": "是123_本人",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1bB8c6cEAc"
+      "url": "https://www.bilibili.com/video/BV15x1Cz5Eby"
     },
     {
       "aid": 116921341053514,
       "bvid": "BV1vPNe6KEuU",
       "title": "福耀科大，你牛在哪？",
-      "play": 71639,
+      "play": 71707,
       "author": "是123_本人",
       "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1vPNe6KEuU"
@@ -207,46 +225,10 @@
       "aid": 116809319646665,
       "bvid": "BV1BV7a6vEXj",
       "title": "福耀科大发布了 本学期学生的 学习生活科研总结视频 #福耀科技大学",
-      "play": 39720,
+      "play": 39750,
       "author": "有说有校啊",
-      "comment_count": 20,
+      "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1BV7a6vEXj"
-    },
-    {
-      "aid": 114550955312521,
-      "bvid": "BV1e3JJzLEfb",
-      "title": "福耀科技大学2025年本科生招生宣传片： 等待敢于打破边界的你！",
-      "play": 2571,
-      "author": "文化教育关注者",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1e3JJzLEfb"
-    },
-    {
-      "aid": 115183473135726,
-      "bvid": "BV1vTH8z1Edc",
-      "title": "福耀科大开学第一课暴击985高校",
-      "play": 970123,
-      "author": "纪事说",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1vTH8z1Edc"
-    },
-    {
-      "aid": 115194898418049,
-      "bvid": "BV1NtpLzfENG",
-      "title": "区区50人的新生开学典礼，福耀科大却请来了孔东梅.何超琼.王兴兴.吴小莉等上百位商界大咖和主持人，而且学生还坐前排。",
-      "play": 4400,
-      "author": "账号已注销",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1NtpLzfENG"
-    },
-    {
-      "aid": 115161947971034,
-      "bvid": "BV1WDYGzkExi",
-      "title": "福耀科大“第一节课”火了，刺痛名校毕业生：感觉大学四年白读了",
-      "play": 118638,
-      "author": "小田爱分享吖",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1WDYGzkExi"
     },
     {
       "aid": 117037925926462,
@@ -258,28 +240,46 @@
       "url": "https://www.bilibili.com/video/BV1TYMB6CEnD"
     },
     {
-      "aid": 114746997081311,
-      "bvid": "BV16aK9zQE9F",
-      "title": "我抱了福耀科技大学！！！！",
-      "play": 242392,
-      "author": "东方岳岳",
+      "aid": 117127566592172,
+      "bvid": "BV1bB8c6cEAc",
+      "title": "去往福耀科大的单程车票！是鸿门宴，还是单刀赴会？",
+      "play": 36036,
+      "author": "是123_本人",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV16aK9zQE9F"
+      "url": "https://www.bilibili.com/video/BV1bB8c6cEAc"
     },
     {
-      "aid": 117812110559125,
-      "bvid": "BV1ezULzrEvd",
-      "title": "#福耀科技大学 #全英文授课 #自负盈亏",
-      "play": 555,
-      "author": "青衿论",
+      "aid": 117647156971544,
+      "bvid": "BV1XXsq6ZEe2",
+      "title": "福耀科技大学首届本科生已经崭露头角接连拿下了多个国际竞赛大奖 #福耀科技大学 #福建高考",
+      "play": 675,
+      "author": "有说有校啊",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1ezULzrEvd"
+      "url": "https://www.bilibili.com/video/BV1XXsq6ZEe2"
+    },
+    {
+      "aid": 117189491367823,
+      "bvid": "BV1g5th6GEuv",
+      "title": "估计清北生都羡慕死了！福耀科大新生礼包刷屏，开学免费配齐全套家当，单套超1000元",
+      "play": 3511,
+      "author": "一只小鲤娱",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1g5th6GEuv"
+    },
+    {
+      "aid": 114659084476250,
+      "bvid": "BV1agM3z9EBi",
+      "title": "福耀科大暂未获批硕博点，本硕博贯通培养将如何实现？王树国：国际上联合剑桥等顶尖院校，国内与厦大、同济合作。",
+      "play": 135183,
+      "author": "疯言且疯语",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1agM3z9EBi"
     },
     {
       "aid": 116787039443539,
       "bvid": "BV1D7jb63Evr",
       "title": "福耀科技大学各院系自负盈亏？校长王树国：绝非要求市场化创收",
-      "play": 100459,
+      "play": 100469,
       "author": "腾讯新闻",
       "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV1D7jb63Evr"
@@ -294,31 +294,22 @@
       "url": "https://www.bilibili.com/video/BV1vD7A62EmP"
     },
     {
-      "aid": 117009052408366,
-      "bvid": "BV1jT386gEct",
-      "title": "福耀科技大学未受“自负盈亏”影响，今年招录依然亮眼#高考#大学",
-      "play": 599,
-      "author": "王土吉爱梦呓",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1jT386gEct"
-    },
-    {
       "aid": 116831733945647,
       "bvid": "BV12cKD6KE9Z",
       "title": "福耀科大澄清自负盈亏争议！学生噤声原因揭秘，张雪峰预言被证实",
-      "play": 33845,
+      "play": 33849,
       "author": "兔子-科普",
       "comment_count": 0,
       "url": "https://www.bilibili.com/video/BV12cKD6KE9Z"
     },
     {
-      "aid": 114923510175677,
-      "bvid": "BV1A18YzdEbQ",
-      "title": "674分上福耀科技大学，被指“脑子进水”？当事人回应",
-      "play": 36621,
-      "author": "掌闻视讯",
+      "aid": 116805712551923,
+      "bvid": "BV1GAjo6xEQ1",
+      "title": "第1250问：为什么福耀科技大学尝试院系“自负盈亏”？",
+      "play": 281,
+      "author": "丁家国",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1A18YzdEbQ"
+      "url": "https://www.bilibili.com/video/BV1GAjo6xEQ1"
     },
     {
       "aid": 116788146804259,
@@ -339,6 +330,15 @@
       "url": "https://www.bilibili.com/video/BV164jR6cEVK"
     },
     {
+      "aid": 114923510175677,
+      "bvid": "BV1A18YzdEbQ",
+      "title": "674分上福耀科技大学，被指“脑子进水”？当事人回应",
+      "play": 36624,
+      "author": "掌闻视讯",
+      "comment_count": 0,
+      "url": "https://www.bilibili.com/video/BV1A18YzdEbQ"
+    },
+    {
       "aid": 116808849818702,
       "bvid": "BV1Y67b6JEgk",
       "title": "曹德旺要求院系自负盈亏，福耀科技大学扛不住了？#曹德旺 #福耀大学 #人才",
@@ -348,37 +348,28 @@
       "url": "https://www.bilibili.com/video/BV1Y67b6JEgk"
     },
     {
-      "aid": 116805712551923,
-      "bvid": "BV1GAjo6xEQ1",
-      "title": "第1250问：为什么福耀科技大学尝试院系“自负盈亏”？",
-      "play": 281,
-      "author": "丁家国",
+      "aid": 117009052408366,
+      "bvid": "BV1jT386gEct",
+      "title": "福耀科技大学未受“自负盈亏”影响，今年招录依然亮眼#高考#大学",
+      "play": 599,
+      "author": "王土吉爱梦呓",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1GAjo6xEQ1"
+      "url": "https://www.bilibili.com/video/BV1jT386gEct"
     },
     {
-      "aid": 116797642641470,
-      "bvid": "BV1w4j16gEgk",
-      "title": "福耀科技大学准备让各专业自负盈亏，没钱开什么大学？",
-      "play": 19775,
-      "author": "阿宝吃了吗",
+      "aid": 116797307163024,
+      "bvid": "BV1SL7g69EJ2",
+      "title": "风波升级！福耀科大否认自负盈亏，曝学生闭麦原因，张雪峰没说错",
+      "play": 9182,
+      "author": "明土灼见",
       "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV1w4j16gEgk"
-    },
-    {
-      "aid": 116803564996435,
-      "bvid": "BV142jX6zEyw",
-      "title": "福耀科技大学自负盈亏你怎么看？#福耀科技大学招生 #福建高考",
-      "play": 501,
-      "author": "有说有校啊",
-      "comment_count": 0,
-      "url": "https://www.bilibili.com/video/BV142jX6zEyw"
+      "url": "https://www.bilibili.com/video/BV1SL7g69EJ2"
     }
   ],
   "clusters": {
     "正面/支持": {
-      "count": 9,
-      "percentage": 4.6,
+      "count": 6,
+      "percentage": 3.7,
       "color": "#2ecc71",
       "representative": [
         {
@@ -387,8 +378,13 @@
           "user": "沙爹旺德佛"
         },
         {
+          "content": "河南省603能报这个学校吗，有希望吗",
+          "likes": 386,
+          "user": "话里话歪"
+        },
+        {
           "content": "最不希望看到是王树国先生名声不保！！！",
-          "likes": 149,
+          "likes": 150,
           "user": "叹号三"
         },
         {
@@ -402,35 +398,20 @@
           "user": "葛市早苗"
         },
         {
-          "content": "希望是一所真正能培养人才的学府，而非是成为资本附庸的工厂，王校长的履历是令人景仰，相信是致力于教，唯一虑在学术圣地是否受资本干预",
-          "likes": 31,
-          "user": "风起风聚"
-        },
-        {
           "content": "作为一个福州人，我一向不看好福州的发展，方方面面都不看好，这是一座没有创新没有活力的城市\n前几年办福耀科技大学，我就觉得是三板斧，注定是虎头蛇尾",
           "likes": 16,
           "user": "十王走马"
-        },
-        {
-          "content": "这是一位前哈尔滨工业大学，西安交通大学校长的讲话，感觉评论区和弹幕很多人在酸，不知道B站风气最近几年为什么变成这样啦！希望福耀科技大学善待每一位学生，也希望每一位学生对学校和老师保持尊重，互相成就彼此。",
-          "likes": 14,
-          "user": "JakeYang911"
-        },
-        {
-          "content": "真正的好校长，国家之栋梁，国家之幸，民族之幸[支持][支持]",
-          "likes": 12,
-          "user": "樊哥高中物理"
         }
       ]
     },
     "负面/质疑": {
-      "count": 9,
-      "percentage": 4.6,
+      "count": 8,
+      "percentage": 4.9,
       "color": "#e74c3c",
       "representative": [
         {
           "content": "他推荐的不一定对，但是他不推荐的一定有门道和大坑等着你",
-          "likes": 1353,
+          "likes": 1356,
           "user": "单机游戏狂魔"
         },
         {
@@ -444,19 +425,14 @@
           "user": "kolrsong"
         },
         {
+          "content": "我当年脑子出问题报的广以都有省教育局接盘，去这种纯民办比我还神人[汤圆]",
+          "likes": 178,
+          "user": "通化生鱼片"
+        },
+        {
           "content": "才招几十个人，大家就没有必要讨论了。第一届民办大学一般都是花钱买生源。",
           "likes": 67,
           "user": "12343211234"
-        },
-        {
-          "content": "别忽悠人了 本来就是没人去报",
-          "likes": 36,
-          "user": "jojo力东方"
-        },
-        {
-          "content": "同一个高中差一届[笑哭]感觉学长被坑了",
-          "likes": 27,
-          "user": "小仙万天"
         },
         {
           "content": "为啥一个民办高校一开就能叫大学不是学院？不是要满足硕士的人数吗？",
@@ -467,28 +443,28 @@
           "content": "福州的民办本科更像是贵族大专而非正规的大学，远远不如厦门和泉州的民办高校",
           "likes": 5,
           "user": "bili_87151534382"
+        },
+        {
+          "content": "民办本科[笑哭]",
+          "likes": 0,
+          "user": "罗辑officical"
         }
       ]
     },
     "中立/观望": {
-      "count": 18,
-      "percentage": 9.3,
+      "count": 15,
+      "percentage": 9.1,
       "color": "#f39c12",
       "representative": [
         {
           "content": "他推荐的不一定对，但是他不推荐的一定有门道和大坑等着你",
-          "likes": 1353,
+          "likes": 1356,
           "user": "单机游戏狂魔"
         },
         {
           "content": "曹旺为了给自己贴金，请人给自己写了一本心若菩提，请了连岳等一帮子文人给自己捧场吹捧[doge]",
           "likes": 630,
           "user": "funkystein"
-        },
-        {
-          "content": "这是大一纯铸币还没开智，我看看到大四的时候回来再看尴尬不[笑哭]",
-          "likes": 433,
-          "user": "火狐狸哈哈哈"
         },
         {
           "content": "这事儿但凡了解一点的人都能意识到这个事情\n那就是一个大学上很烧钱的，工科，医学，甚至农学，甚至做实验的文理科，都很烧钱\n说句不好听的，你给韦神一顿两个馒头一瓶水，虽然不符合人道主义，但他该研究出来ns方程照样能研究出来ns方程\n但工科就是不烧钱就出不来成果，甚至烧钱了也不一定出得来\n福耀科技大学号称要搞工科，甚至曹旺先生介绍要搞深度产学研，这是更烧钱的！\n产学研需要很多很多的资金，光是招揽人才就得招揽两样，理论专精的教授和有丰富工作经验的大厂工程师，缺一不可\n同时，因为做的都是最前沿的东西，失败率也会比不产学研的高，因为普通科研只要搞出来有趣的有新意的东西就行，但产学研还得考虑研究成果能不能大",
@@ -507,29 +483,39 @@
         },
         {
           "content": "我的评价是让子弹再飞一会儿呗 等等看看第一届的毕业生什么情况",
-          "likes": 229,
+          "likes": 230,
           "user": "鼠鼠Official_"
         },
         {
-          "content": "等第一批毕业就业了，就会暴涨人数，声名远扬，啥口碑都没就业待遇好",
-          "likes": 129,
-          "user": "阿锋游记"
+          "content": "看看就行了，洗洗更健康",
+          "likes": 106,
+          "user": "玉龙陆逊"
+        },
+        {
+          "content": "我替兄弟们试试水，考上了厦大硕士，报了福耀联培，等我三年后的消息[doge_金箍]",
+          "likes": 79,
+          "user": "自由落体的人"
         }
       ]
     },
     "对比讨论": {
-      "count": 37,
-      "percentage": 19.1,
+      "count": 33,
+      "percentage": 20.1,
       "color": "#3498db",
       "representative": [
         {
           "content": "浙大一年380亿，中大一年210亿，深大一年70亿，福耀科大一年8亿，曹今年还要各院系自负盈亏[滑稽][滑稽][滑稽]",
-          "likes": 1962,
+          "likes": 1964,
           "user": "Pffun"
         },
         {
+          "content": "福耀玻璃职业技术学院",
+          "likes": 622,
+          "user": "超䨻科技"
+        },
+        {
           "content": "什么福耀科大，其实就是福耀技工",
-          "likes": 611,
+          "likes": 613,
           "user": "江南的雪2011"
         },
         {
@@ -539,7 +525,7 @@
         },
         {
           "content": "能说出：工资不能太高，不然会影响其他企业发展。这种话的人，竟然还有人信他，你还不如信他是秦始皇，最多被骗钱，这个可是被骗几十年的前途，如果是我，直退学重考，还来得及。",
-          "likes": 453,
+          "likes": 465,
           "user": "李枝峰"
         },
         {
@@ -548,28 +534,23 @@
           "user": "FFF团团长六代目"
         },
         {
+          "content": "清华？不去！\n北大？不去！\n俺就要上福耀科大！",
+          "likes": 323,
+          "user": "莫名YZ"
+        },
+        {
           "content": "这事儿但凡了解一点的人都能意识到这个事情\n那就是一个大学上很烧钱的，工科，医学，甚至农学，甚至做实验的文理科，都很烧钱\n说句不好听的，你给韦神一顿两个馒头一瓶水，虽然不符合人道主义，但他该研究出来ns方程照样能研究出来ns方程\n但工科就是不烧钱就出不来成果，甚至烧钱了也不一定出得来\n福耀科技大学号称要搞工科，甚至曹旺先生介绍要搞深度产学研，这是更烧钱的！\n产学研需要很多很多的资金，光是招揽人才就得招揽两样，理论专精的教授和有丰富工作经验的大厂工程师，缺一不可\n同时，因为做的都是最前沿的东西，失败率也会比不产学研的高，因为普通科研只要搞出来有趣的有新意的东西就行，但产学研还得考虑研究成果能不能大",
           "likes": 314,
           "user": "lastdance最后一舞"
-        },
-        {
-          "content": "王树国，福耀科技大学校长，西安交通大学原校长（2014-2024），哈尔滨工业大学原原校长（2002-2014）[doge]",
-          "likes": 285,
-          "user": "GHTHBD"
-        },
-        {
-          "content": "福耀的员工先把自己孩子送进去做试验，看看四年后有多少成了科学家或企业家人才",
-          "likes": 241,
-          "user": "呼啦圈而"
         }
       ]
     },
     "_summary": {
-      "total_comments": 194,
-      "classified": 60,
-      "unclassified": 134
+      "total_comments": 164,
+      "classified": 52,
+      "unclassified": 112
     }
   },
-  "total_videos": 41,
-  "total_comments": 194
+  "total_videos": 40,
+  "total_comments": 164
 }

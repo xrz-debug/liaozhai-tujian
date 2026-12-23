@@ -17,9 +17,9 @@
 <main>
   <div class="event-header">
     <div class="meta">
-      <span>📹 38 个相关视频</span>
-      <span>💬 156 条评论（去重）</span>
-      <span>📅 采集于 2026-12-22 08:33</span>
+      <span>📹 44 个相关视频</span>
+      <span>💬 189 条评论（去重）</span>
+      <span>📅 采集于 2026-12-23 08:26</span>
     </div>
   </div>
 
@@ -30,9 +30,9 @@
   </div>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
   <script>
-    const dates = ["2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-30", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"];
-    const totalData = [243, 140, 250, 233, 193, 224, 274, 161, 188, 160, 246, 142, 312, 181, 187, 166, 80, 297, 122, 140, 141, 141, 148, 141, 178, 176, 151, 104, 421, 146, 231, 441, 148, 141, 261, 184, 192, 314, 172, 247, 187, 213, 175, 277, 215, 180, 182, 144, 208, 159, 158, 181, 180, 166, 163, 119, 151, 164, 190, 164, 111, 252, 200, 160, 170, 101, 184, 151, 204, 227, 120, 191, 423, 106, 180, 160, 160, 180, 160, 188, 165, 258, 188, 148, 184, 153, 136, 243, 210, 145, 315, 217, 194, 237, 256, 224, 186, 245, 201, 477, 140, 307, 169, 226, 175, 231, 153, 282, 193, 198, 311, 206, 167, 188, 213, 108, 109, 136, 149, 189, 132, 231, 169, 195, 196, 208, 255, 209, 209, 189, 188, 198, 258, 210, 247, 203, 317, 144, 144, 368, 170, 390, 259, 198, 194, 164, 156];
-    const clusterData = {"\u6b63\u9762/\u652f\u6301": [48, 5, 12, 8, 5, 8, 11, 8, 8, 5, 10, 6, 13, 8, 8, 8, 4, 11, 5, 7, 5, 7, 5, 4, 6, 6, 5, 4, 15, 6, 7, 12, 6, 5, 9, 4, 7, 11, 5, 7, 5, 6, 6, 11, 10, 6, 10, 8, 12, 5, 5, 6, 6, 10, 6, 5, 9, 12, 9, 6, 4, 8, 10, 6, 6, 4, 9, 4, 7, 10, 6, 6, 17, 3, 7, 6, 4, 6, 5, 9, 5, 8, 7, 6, 5, 4, 5, 11, 5, 5, 12, 7, 8, 7, 11, 6, 7, 12, 11, 17, 5, 13, 10, 10, 8, 7, 8, 12, 8, 9, 14, 13, 9, 10, 11, 6, 5, 7, 7, 10, 11, 16, 9, 11, 10, 14, 11, 11, 13, 9, 12, 11, 15, 11, 11, 9, 16, 9, 7, 20, 7, 15, 13, 12, 9, 6, 9], "\u8d1f\u9762/\u8d28\u7591": [67, 15, 24, 23, 18, 22, 24, 17, 20, 17, 18, 18, 29, 18, 18, 16, 13, 29, 17, 17, 20, 17, 14, 13, 16, 21, 15, 12, 35, 20, 18, 38, 16, 16, 20, 14, 17, 30, 17, 29, 17, 19, 14, 25, 19, 18, 17, 10, 19, 13, 13, 17, 18, 17, 15, 10, 14, 13, 16, 14, 12, 22, 20, 16, 11, 9, 15, 14, 18, 20, 9, 15, 30, 9, 20, 16, 16, 16, 10, 13, 13, 19, 13, 15, 17, 12, 13, 24, 14, 12, 25, 17, 14, 17, 17, 13, 17, 19, 13, 30, 11, 23, 15, 20, 18, 21, 18, 27, 20, 19, 22, 17, 18, 21, 26, 15, 11, 16, 12, 20, 12, 18, 14, 18, 17, 20, 20, 21, 20, 20, 18, 21, 25, 22, 23, 13, 32, 15, 15, 31, 12, 35, 14, 19, 9, 8, 7], "\u4e2d\u7acb/\u89c2\u671b": [35, 11, 23, 25, 15, 24, 26, 15, 15, 8, 12, 11, 20, 11, 10, 17, 9, 24, 10, 10, 11, 16, 9, 9, 9, 15, 10, 7, 24, 8, 10, 28, 7, 8, 19, 8, 8, 14, 10, 12, 10, 14, 11, 21, 12, 15, 13, 7, 16, 10, 10, 9, 11, 15, 12, 10, 7, 15, 10, 16, 8, 15, 19, 9, 10, 8, 14, 8, 16, 20, 8, 14, 26, 7, 18, 15, 12, 11, 14, 12, 11, 16, 17, 14, 10, 9, 9, 18, 23, 16, 25, 18, 20, 22, 17, 19, 14, 22, 20, 33, 14, 25, 11, 20, 12, 21, 16, 30, 15, 19, 21, 17, 16, 16, 18, 7, 14, 17, 15, 19, 11, 17, 9, 19, 19, 19, 13, 20, 19, 13, 13, 20, 21, 19, 22, 16, 23, 17, 11, 26, 17, 24, 18, 14, 18, 15, 16], "\u5bf9\u6bd4\u8ba8\u8bba": [42, 45, 68, 71, 59, 66, 80, 55, 51, 54, 58, 36, 76, 48, 45, 52, 33, 71, 44, 45, 49, 49, 44, 45, 44, 54, 51, 39, 106, 46, 57, 111, 47, 50, 79, 50, 51, 77, 53, 60, 49, 58, 49, 75, 53, 55, 60, 47, 62, 41, 41, 50, 54, 54, 47, 26, 55, 53, 55, 47, 35, 69, 60, 48, 32, 26, 41, 43, 61, 74, 40, 52, 110, 33, 55, 46, 46, 48, 39, 47, 46, 59, 46, 43, 43, 38, 34, 64, 59, 39, 85, 58, 46, 61, 61, 52, 50, 67, 53, 111, 39, 78, 43, 58, 41, 60, 45, 78, 50, 47, 65, 54, 42, 46, 53, 31, 24, 36, 29, 47, 35, 51, 30, 45, 46, 49, 59, 48, 48, 35, 41, 47, 54, 51, 61, 42, 79, 40, 33, 83, 33, 88, 51, 48, 37, 33, 35]};
+    const dates = ["2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-30", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"];
+    const totalData = [243, 140, 250, 233, 193, 224, 274, 161, 188, 160, 246, 142, 312, 181, 187, 166, 80, 297, 122, 140, 141, 141, 148, 141, 178, 176, 151, 104, 421, 146, 231, 441, 148, 141, 261, 184, 192, 314, 172, 247, 187, 213, 175, 277, 215, 180, 182, 144, 208, 159, 158, 181, 180, 166, 163, 119, 151, 164, 190, 164, 111, 252, 200, 160, 170, 101, 184, 151, 204, 227, 120, 191, 423, 106, 180, 160, 160, 180, 160, 188, 165, 258, 188, 148, 184, 153, 136, 243, 210, 145, 315, 217, 194, 237, 256, 224, 186, 245, 201, 477, 140, 307, 169, 226, 175, 231, 153, 282, 193, 198, 311, 206, 167, 188, 213, 108, 109, 136, 149, 189, 132, 231, 169, 195, 196, 208, 255, 209, 209, 189, 188, 198, 258, 210, 247, 203, 317, 144, 144, 368, 170, 390, 259, 198, 194, 164, 156, 189];
+    const clusterData = {"\u6b63\u9762/\u652f\u6301": [48, 5, 12, 8, 5, 8, 11, 8, 8, 5, 10, 6, 13, 8, 8, 8, 4, 11, 5, 7, 5, 7, 5, 4, 6, 6, 5, 4, 15, 6, 7, 12, 6, 5, 9, 4, 7, 11, 5, 7, 5, 6, 6, 11, 10, 6, 10, 8, 12, 5, 5, 6, 6, 10, 6, 5, 9, 12, 9, 6, 4, 8, 10, 6, 6, 4, 9, 4, 7, 10, 6, 6, 17, 3, 7, 6, 4, 6, 5, 9, 5, 8, 7, 6, 5, 4, 5, 11, 5, 5, 12, 7, 8, 7, 11, 6, 7, 12, 11, 17, 5, 13, 10, 10, 8, 7, 8, 12, 8, 9, 14, 13, 9, 10, 11, 6, 5, 7, 7, 10, 11, 16, 9, 11, 10, 14, 11, 11, 13, 9, 12, 11, 15, 11, 11, 9, 16, 9, 7, 20, 7, 15, 13, 12, 9, 6, 9, 8], "\u8d1f\u9762/\u8d28\u7591": [67, 15, 24, 23, 18, 22, 24, 17, 20, 17, 18, 18, 29, 18, 18, 16, 13, 29, 17, 17, 20, 17, 14, 13, 16, 21, 15, 12, 35, 20, 18, 38, 16, 16, 20, 14, 17, 30, 17, 29, 17, 19, 14, 25, 19, 18, 17, 10, 19, 13, 13, 17, 18, 17, 15, 10, 14, 13, 16, 14, 12, 22, 20, 16, 11, 9, 15, 14, 18, 20, 9, 15, 30, 9, 20, 16, 16, 16, 10, 13, 13, 19, 13, 15, 17, 12, 13, 24, 14, 12, 25, 17, 14, 17, 17, 13, 17, 19, 13, 30, 11, 23, 15, 20, 18, 21, 18, 27, 20, 19, 22, 17, 18, 21, 26, 15, 11, 16, 12, 20, 12, 18, 14, 18, 17, 20, 20, 21, 20, 20, 18, 21, 25, 22, 23, 13, 32, 15, 15, 31, 12, 35, 14, 19, 9, 8, 7, 12], "\u4e2d\u7acb/\u89c2\u671b": [35, 11, 23, 25, 15, 24, 26, 15, 15, 8, 12, 11, 20, 11, 10, 17, 9, 24, 10, 10, 11, 16, 9, 9, 9, 15, 10, 7, 24, 8, 10, 28, 7, 8, 19, 8, 8, 14, 10, 12, 10, 14, 11, 21, 12, 15, 13, 7, 16, 10, 10, 9, 11, 15, 12, 10, 7, 15, 10, 16, 8, 15, 19, 9, 10, 8, 14, 8, 16, 20, 8, 14, 26, 7, 18, 15, 12, 11, 14, 12, 11, 16, 17, 14, 10, 9, 9, 18, 23, 16, 25, 18, 20, 22, 17, 19, 14, 22, 20, 33, 14, 25, 11, 20, 12, 21, 16, 30, 15, 19, 21, 17, 16, 16, 18, 7, 14, 17, 15, 19, 11, 17, 9, 19, 19, 19, 13, 20, 19, 13, 13, 20, 21, 19, 22, 16, 23, 17, 11, 26, 17, 24, 18, 14, 18, 15, 16, 15], "\u5bf9\u6bd4\u8ba8\u8bba": [42, 45, 68, 71, 59, 66, 80, 55, 51, 54, 58, 36, 76, 48, 45, 52, 33, 71, 44, 45, 49, 49, 44, 45, 44, 54, 51, 39, 106, 46, 57, 111, 47, 50, 79, 50, 51, 77, 53, 60, 49, 58, 49, 75, 53, 55, 60, 47, 62, 41, 41, 50, 54, 54, 47, 26, 55, 53, 55, 47, 35, 69, 60, 48, 32, 26, 41, 43, 61, 74, 40, 52, 110, 33, 55, 46, 46, 48, 39, 47, 46, 59, 46, 43, 43, 38, 34, 64, 59, 39, 85, 58, 46, 61, 61, 52, 50, 67, 53, 111, 39, 78, 43, 58, 41, 60, 45, 78, 50, 47, 65, 54, 42, 46, 53, 31, 24, 36, 29, 47, 35, 51, 30, 45, 46, 49, 59, 48, 48, 35, 41, 47, 54, 51, 61, 42, 79, 40, 33, 83, 33, 88, 51, 48, 37, 33, 35, 37]};
     new Chart(document.getElementById('trendChart'), {
       type: 'line',
       data: {
@@ -61,135 +61,163 @@
     
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1eDpF6mEgb" target="_blank">张雪峰当初浅谈“福耀科大”，如今再看，他的预判格外清醒！太历害了！</a>
-          <div class="stats">UP主: 酷帅漫画社 · 播放: 420,846 · 评论: 400</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1LfCLzcE55" target="_blank">福耀科技大学单方面毁约教职offer，不打算办下去了吗？</a>
-          <div class="stats">UP主: 芋泥波波818 · 播放: 55,954 · 评论: 400</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1F3UtzJE9a" target="_blank">如何看待知乎上普遍唱衰福耀科技大学？</a>
-          <div class="stats">UP主: BOOM2049 · 播放: 15,478 · 评论: 11</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1TVUKzBE1o" target="_blank">12月15日，福耀科技大学校长王树国走进成都校园，官宣该校2027年将在川招生。（川观新闻记者 钟帆）</a>
-          <div class="stats">UP主: 川观新闻 · 播放: 10,269 · 评论: 8</div>
+          <div class="stats">UP主: 酷帅漫画社 · 播放: 421,497 · 评论: 400</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1HMCJzDEYf" target="_blank">张雪峰：福耀科技大学，三本都不如，太敢说了。</a>
-          <div class="stats">UP主: 一点点晚风----- · 播放: 25,404 · 评论: 17</div>
+          <div class="stats">UP主: 一点点晚风----- · 播放: 25,967 · 评论: 18</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1RzHvzFEtf" target="_blank">《福耀科技大学》福耀大学刚开学就把一群985学生整破防了！</a>
-          <div class="stats">UP主: 暴力蛙纪实 · 播放: 130,248 · 评论: 400</div>
+          <a href="https://www.bilibili.com/video/BV1LfCLzcE55" target="_blank">福耀科技大学单方面毁约教职offer，不打算办下去了吗？</a>
+          <div class="stats">UP主: 芋泥波波818 · 播放: 57,198 · 评论: 400</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1asAnzqEEQ" target="_blank">实拍福耀科技大学：居然仅50名学生！</a>
-          <div class="stats">UP主: 小喂的味旅程 · 播放: 422,720 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1kJ2ABFErc" target="_blank">百亿倾资，新型研究型大学：福耀科技大学</a>
+          <div class="stats">UP主: Top-school · 播放: 827 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1w6p7zbEQA" target="_blank">【完整版】福耀科技大学开学典礼 王树国校长致辞</a>
-          <div class="stats">UP主: 央视网 · 播放: 84,624 · 评论: 20</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1b9xD6bETB" target="_blank">福耀科技大学单方面毁约教职offer,不打算办下去了吗？</a>
-          <div class="stats">UP主: 记得每天喝八杯水 · 播放: 455,194 · 评论: 0</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1xic8e9EK4" target="_blank">福耀科技大学--福州--福建</a>
-          <div class="stats">UP主: 公里数123 · 播放: 641 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV13LUyzDE1H" target="_blank">福耀科技大学到底是什么档次？张雪峰老师真的是太敢说了！</a>
+          <div class="stats">UP主: 解社长真知灼见 · 播放: 283 · 评论: 1</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV15JW26JEuP" target="_blank">2026年11月11日“科学之光·实业之基” 科学论坛暨未来科学大奖十周年特展（福州站）在福耀科技大学启幕</a>
           <div class="stats">UP主: 孔焯威 · 播放: 136 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1YT6wBoEwq" target="_blank">我孩子能考690，我非常焦虑，我想让他上福耀科技大学</a>
-          <div class="stats">UP主: 山东学姐聊高报 · 播放: 45,478 · 评论: 40</div>
+          <a href="https://www.bilibili.com/video/BV1RzHvzFEtf" target="_blank">《福耀科技大学》福耀大学刚开学就把一群985学生整破防了！</a>
+          <div class="stats">UP主: 暴力蛙纪实 · 播放: 130,269 · 评论: 400</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1kJ2ABFErc" target="_blank">百亿倾资，新型研究型大学：福耀科技大学</a>
-          <div class="stats">UP主: Top-school · 播放: 826 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1xic8e9EK4" target="_blank">福耀科技大学--福州--福建</a>
+          <div class="stats">UP主: 公里数123 · 播放: 641 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1CyTC62EAL" target="_blank">【采风】福耀科技大学（2025首届招生）还能办下去吗？</a>
-          <div class="stats">UP主: 邪恶鹦鹉5号机 · 播放: 134,887 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1GMJ4zhE7m" target="_blank">翱翔科技之巅，俯瞰未来学府——福耀科技大学震撼航拍宣传片</a>
+          <div class="stats">UP主: 亿航_天空引擎 · 播放: 354 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1mdQzYbER2" target="_blank">对标斯坦福？福耀科技大学 靠谱吗?它是干什么的？适合谁读？</a>
-          <div class="stats">UP主: 北大研哥 · 播放: 91,972 · 评论: 40</div>
+          <div class="stats">UP主: 北大研哥 · 播放: 91,981 · 评论: 140</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV16aK9zQE9F" target="_blank">我抱了福耀科技大学！！！！</a>
+          <div class="stats">UP主: 东方岳岳 · 播放: 242,698 · 评论: 40</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1asAnzqEEQ" target="_blank">实拍福耀科技大学：居然仅50名学生！</a>
+          <div class="stats">UP主: 小喂的味旅程 · 播放: 422,794 · 评论: 60</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1w6p7zbEQA" target="_blank">【完整版】福耀科技大学开学典礼 王树国校长致辞</a>
+          <div class="stats">UP主: 央视网 · 播放: 84,627 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV18zfCBQEGG" target="_blank">福耀科技大学新生开学典礼【共筑中国梦】王慧军 同恩师戴玉强 戴梓伊 孙杰一同演唱</a>
+          <div class="stats">UP主: 壹娱局长 · 播放: 187 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1e3JJzLEfb" target="_blank">福耀科技大学2025年本科生招生宣传片： 等待敢于打破边界的你！</a>
+          <div class="stats">UP主: 文化教育关注者 · 播放: 2,573 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1YT6wBoEwq" target="_blank">我孩子能考690，我非常焦虑，我想让他上福耀科技大学</a>
+          <div class="stats">UP主: 山东学姐聊高报 · 播放: 45,486 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1JAj2zREzB" target="_blank">福耀科技大学首届招生宣传片 梵曲配音</a>
           <div class="stats">UP主: 梵曲配音 · 播放: 3,815 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1LGtN6mERF" target="_blank">福耀科技大学能容纳1点6万人，为什么两年加起来才招了150名学生？</a>
-          <div class="stats">UP主: 杂谈工作室 · 播放: 59,490 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1F3UtzJE9a" target="_blank">如何看待知乎上普遍唱衰福耀科技大学？</a>
+          <div class="stats">UP主: BOOM2049 · 播放: 16,057 · 评论: 11</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV16aK9zQE9F" target="_blank">我抱了福耀科技大学！！！！</a>
-          <div class="stats">UP主: 东方岳岳 · 播放: 242,626 · 评论: 0</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1spU6z8E2W" target="_blank">福耀科大建成首条高校芯片生产线</a>
-          <div class="stats">UP主: 阿拉富贵儿啊 · 播放: 0 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1cqmEY7EKL" target="_blank">福耀科技大学航拍</a>
+          <div class="stats">UP主: BIN-7叔 · 播放: 4,351 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1UNjR6LEe3" target="_blank">风波升级！福耀科大澄清自负盈亏，曝学生沉默原因，张雪峰说对了</a>
-          <div class="stats">UP主: 乐乐制片厂 · 播放: 61,342 · 评论: 0</div>
+          <div class="stats">UP主: 乐乐制片厂 · 播放: 61,357 · 评论: 19</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1BM7t6pE8f" target="_blank">福耀科大澄清自负盈亏争议！学生噤声原因揭秘，张雪峰预言被证实</a>
-          <div class="stats">UP主: 来口西瓜呗 · 播放: 301,872 · 评论: 0</div>
+          <div class="stats">UP主: 来口西瓜呗 · 播放: 301,893 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1bB8c6cEAc" target="_blank">去往福耀科大的单程车票！是鸿门宴，还是单刀赴会？</a>
-          <div class="stats">UP主: 是123_本人 · 播放: 36,135 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1spU6z8E2W" target="_blank">福耀科大建成首条高校芯片生产线</a>
+          <div class="stats">UP主: 阿拉富贵儿啊 · 播放: 12 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1BV7a6vEXj" target="_blank">福耀科大发布了 本学期学生的 学习生活科研总结视频 #福耀科技大学</a>
-          <div class="stats">UP主: 有说有校啊 · 播放: 39,794 · 评论: 0</div>
+          <div class="stats">UP主: 有说有校啊 · 播放: 39,796 · 评论: 20</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1WDYGzkExi" target="_blank">福耀科大“第一节课”火了，刺痛名校毕业生：感觉大学四年白读了</a>
+          <div class="stats">UP主: 小田爱分享吖 · 播放: 118,731 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1vPNe6KEuU" target="_blank">福耀科大，你牛在哪？</a>
-          <div class="stats">UP主: 是123_本人 · 播放: 71,801 · 评论: 0</div>
+          <div class="stats">UP主: 是123_本人 · 播放: 71,870 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1bB8c6cEAc" target="_blank">去往福耀科大的单程车票！是鸿门宴，还是单刀赴会？</a>
+          <div class="stats">UP主: 是123_本人 · 播放: 36,198 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1vTH8z1Edc" target="_blank">福耀科大开学第一课暴击985高校</a>
-          <div class="stats">UP主: 纪事说 · 播放: 970,175 · 评论: 0</div>
+          <div class="stats">UP主: 纪事说 · 播放: 970,192 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1agM3z9EBi" target="_blank">福耀科大暂未获批硕博点，本硕博贯通培养将如何实现？王树国：国际上联合剑桥等顶尖院校，国内与厦大、同济合作。</a>
-          <div class="stats">UP主: 疯言且疯语 · 播放: 135,205 · 评论: 0</div>
+          <div class="stats">UP主: 疯言且疯语 · 播放: 135,220 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV15x1Cz5Eby" target="_blank">福耀科大建成首条高校芯片生产线，产值可能过百亿！</a>
-          <div class="stats">UP主: 模力算-WisebaseHub · 播放: 705 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1LGtN6mERF" target="_blank">福耀科技大学能容纳1点6万人，为什么两年加起来才招了150名学生？</a>
+          <div class="stats">UP主: 杂谈工作室 · 播放: 59,512 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1NtpLzfENG" target="_blank">区区50人的新生开学典礼，福耀科大却请来了孔东梅.何超琼.王兴兴.吴小莉等上百位商界大咖和主持人，而且学生还坐前排。</a>
+          <div class="stats">UP主: 账号已注销 · 播放: 4,400 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1QrQvYpEPP" target="_blank">福耀大学应该依托福耀玻璃，搞职业教育，而不是8年本硕博连读</a>
+          <div class="stats">UP主: 郝爸成长教练 · 播放: 18,077 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1ZcVg6bEsd" target="_blank">快高考填报志愿了，沉浸式带你逛一圈福耀科技大学</a>
+          <div class="stats">UP主: 还在跑步的火啊 · 播放: 4,975 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1ogUWzYEMg" target="_blank">福耀大学香港vs福州</a>
+          <div class="stats">UP主: 郑海峰1124 · 播放: 24 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1CrUAzQEWe" target="_blank">还在为企业战略、人才梯队发展陷入瓶颈来《心若菩提特训营》，解码福耀集团四十余年实战商道智慧。地点：福州｜福耀科技大学 + 福耀集团总部学制：3 天 2 夜</a>
+          <div class="stats">UP主: 福耀科技大学商学教育 · 播放: 21 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1ezULzrEvd" target="_blank">#福耀科技大学 #全英文授课 #自负盈亏</a>
-          <div class="stats">UP主: 青衿论 · 播放: 947 · 评论: 0</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1D7jb63Evr" target="_blank">福耀科技大学各院系自负盈亏？校长王树国：绝非要求市场化创收</a>
-          <div class="stats">UP主: 腾讯新闻 · 播放: 100,476 · 评论: 0</div>
-        </div>
-        <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1vD7A62EmP" target="_blank">666！福耀科技大学准备让各专业自负盈亏！</a>
-          <div class="stats">UP主: 整点电子瓜子 · 播放: 2,746 · 评论: 0</div>
+          <div class="stats">UP主: 青衿论 · 播放: 1,080 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV12cKD6KE9Z" target="_blank">福耀科大澄清自负盈亏争议！学生噤声原因揭秘，张雪峰预言被证实</a>
-          <div class="stats">UP主: 兔子-科普 · 播放: 33,857 · 评论: 0</div>
+          <div class="stats">UP主: 兔子-科普 · 播放: 33,862 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1vD7A62EmP" target="_blank">666！福耀科技大学准备让各专业自负盈亏！</a>
+          <div class="stats">UP主: 整点电子瓜子 · 播放: 2,747 · 评论: 0</div>
+        </div>
+        <div class="video-item">
+          <a href="https://www.bilibili.com/video/BV1D7jb63Evr" target="_blank">福耀科技大学各院系自负盈亏？校长王树国：绝非要求市场化创收</a>
+          <div class="stats">UP主: 腾讯新闻 · 播放: 100,480 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV164jR6cEVK" target="_blank">福耀科技大学能自负盈亏吗</a>
           <div class="stats">UP主: 谢作诗的经济学课 · 播放: 2,965 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1GAjo6xEQ1" target="_blank">第1250问：为什么福耀科技大学尝试院系“自负盈亏”？</a>
-          <div class="stats">UP主: 丁家国 · 播放: 281 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV1jT386gEct" target="_blank">福耀科技大学未受“自负盈亏”影响，今年招录依然亮眼#高考#大学</a>
+          <div class="stats">UP主: 王土吉爱梦呓 · 播放: 599 · 评论: 0</div>
         </div>
         <div class="video-item">
           <a href="https://www.bilibili.com/video/BV1t2j863E1G" target="_blank">福耀科技大学：自负盈亏错在哪了！</a>
@@ -200,16 +228,12 @@
           <div class="stats">UP主: 苏拉有话说 · 播放: 135 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1SL7g69EJ2" target="_blank">风波升级！福耀科大否认自负盈亏，曝学生闭麦原因，张雪峰没说错</a>
-          <div class="stats">UP主: 明土灼见 · 播放: 9,182 · 评论: 0</div>
-        </div>
-        <div class="video-item">
           <a href="https://www.bilibili.com/video/BV15NjB6GEqe" target="_blank">院系必须自负盈亏！福耀科大一刀戳破高教多年顽疾</a>
           <div class="stats">UP主: 行知探索圈 · 播放: 512 · 评论: 0</div>
         </div>
         <div class="video-item">
-          <a href="https://www.bilibili.com/video/BV1i5ctecEqK" target="_blank">福耀科技大学对面村子有一门八进士，曹德旺：他们比我聪明，99%支持我在这办大学。</a>
-          <div class="stats">UP主: 深圳卫视科创最前沿 · 播放: 1,531 · 评论: 0</div>
+          <a href="https://www.bilibili.com/video/BV142jX6zEyw" target="_blank">福耀科技大学自负盈亏你怎么看？#福耀科技大学招生 #福建高考</a>
+          <div class="stats">UP主: 有说有校啊 · 播放: 501 · 评论: 0</div>
         </div>
   </div>
 
@@ -218,27 +242,31 @@
     
         <div class="cluster-card" style="border-left: 4px solid #2ecc71;">
           <h4>正面/支持</h4>
-          <div class="stat">9 条 (5.8%)</div>
+          <div class="stat">8 条 (4.2%)</div>
           
             <div class="comment-item">
               <div class="text">以前还觉得老曹很了不起全世界都在用他的产品，但是看了某个纪录片以后看到工人没任何防备设施在弄玻璃，还有工贼自我骄傲，这就不是努力厂吗</div>
-              <div class="info">@沙爹旺德佛 · 👍 852</div>
+              <div class="info">@沙爹旺德佛 · 👍 854</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">河南省603能报这个学校吗，有希望吗</div>
+              <div class="info">@话里话歪 · 👍 386</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">有清北我不上，我就要上福耀科技大学[支持]</div>
+              <div class="info">@邻家塔菲 · 👍 191</div>
             </div>
             <div class="comment-item">
               <div class="text">最不希望看到是王树国先生名声不保！！！</div>
               <div class="info">@叹号三 · 👍 150</div>
             </div>
             <div class="comment-item">
+              <div class="text">支持 早日火！！</div>
+              <div class="info">@葛市早苗 · 👍 55</div>
+            </div>
+            <div class="comment-item">
               <div class="text">希望他和西湖大学都能起个试验性带头作用吧，做一些实质性改革，要是未来20年普通大学教育还是这样，去这些学校也未尝不可，不过目前不推荐学生去赌前程</div>
               <div class="info">@落日信箱ve · 👍 55</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">支持 早日火！！</div>
-              <div class="info">@葛市早苗 · 👍 54</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">希望是一所真正能培养人才的学府，而非是成为资本附庸的工厂，王校长的履历是令人景仰，相信是致力于教，唯一虑在学术圣地是否受资本干预</div>
-              <div class="info">@风起风聚 · 👍 31</div>
             </div>
             <div class="comment-item">
               <div class="text">作为一个福州人，我一向不看好福州的发展，方方面面都不看好，这是一座没有创新没有活力的城市
@@ -246,21 +274,21 @@
               <div class="info">@十王走马 · 👍 18</div>
             </div>
             <div class="comment-item">
-              <div class="text">这是一位前哈尔滨工业大学，西安交通大学校长的讲话，感觉评论区和弹幕很多人在酸，不知道B站风气最近几年为什么变成这样啦！希望福耀科技大学善待每一位学生，也希望每一位学生对学校和老师保持尊重，互相成就彼此。</div>
-              <div class="info">@JakeYang911 · 👍 14</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">真正的好校长，国家之栋梁，国家之幸，民族之幸[支持][支持]</div>
-              <div class="info">@樊哥高中物理 · 👍 12</div>
+              <div class="text">东大的画大饼的现象极为普遍。我以前非常看好这所学校，现在看手机我错了。第二年这学校招生规模直接翻倍，从50变成100。照此速度这学校的规模可能每年1000以上。最后跟普通民办高校一样。</div>
+              <div class="info">@爱喝脉动的大熊 · 👍 10</div>
             </div>
         </div>
         <div class="cluster-card" style="border-left: 4px solid #e74c3c;">
           <h4>负面/质疑</h4>
-          <div class="stat">7 条 (4.5%)</div>
+          <div class="stat">12 条 (6.3%)</div>
           
             <div class="comment-item">
               <div class="text">他推荐的不一定对，但是他不推荐的一定有门道和大坑等着你</div>
-              <div class="info">@单机游戏狂魔 · 👍 1363</div>
+              <div class="info">@单机游戏狂魔 · 👍 1365</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">学生也是绝了，为了包就业600分来这种民办，不如去双非一本学电气计算机[笑哭]</div>
+              <div class="info">@煎豉 · 👍 900</div>
             </div>
             <div class="comment-item">
               <div class="text">说实话，手里攥着600多分，把下半生命运赌在一所民办大学上，有这个勇气的人不多！</div>
@@ -271,29 +299,29 @@
               <div class="info">@kolrsong · 👍 552</div>
             </div>
             <div class="comment-item">
+              <div class="text">先不说别的，如果你是高考分比较低的话，报一些集团公司开的民办的大学是真的有好处，我们学校之前一个学姐就报了个普通的民办二本，毕业了之后可以直接分配到他们集团企业上班，这确确实实是真的毕业包分配 如果你的分数不算高的话，去报一些民办的学校，确实是挺有好处的，但是你985的分数去报这种学校确实是一场豪赌了，不过后面的不敢说，起码第一批的学生肯定包分配，待遇肯定也够好，不然怎么吸引以后的学生？所以第一批学生他们肯定会重点关照的[doge]</div>
+              <div class="info">@看那日风吹雪 · 👍 441</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">我当年脑子出问题报的广以都有省教育局接盘，去这种纯民办比我还神人[汤圆]</div>
+              <div class="info">@通化生鱼片 · 👍 178</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">那西湖大学呢？？他也是民办学校，施一公办的[吃瓜][吃瓜][吃瓜]</div>
+              <div class="info">@焰影幻梦灵犀 · 👍 139</div>
+            </div>
+            <div class="comment-item">
               <div class="text">才招几十个人，大家就没有必要讨论了。第一届民办大学一般都是花钱买生源。</div>
               <div class="info">@12343211234 · 👍 67</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">为啥一个民办高校一开就能叫大学不是学院？不是要满足硕士的人数吗？</div>
-              <div class="info">@她是年少惊艳 · 👍 22</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">福州的民办本科更像是贵族大专而非正规的大学，远远不如厦门和泉州的民办高校</div>
-              <div class="info">@bili_87151534382 · 👍 6</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">民办本科[笑哭]</div>
-              <div class="info">@罗辑officical · 👍 1</div>
             </div>
         </div>
         <div class="cluster-card" style="border-left: 4px solid #f39c12;">
           <h4>中立/观望</h4>
-          <div class="stat">16 条 (10.3%)</div>
+          <div class="stat">15 条 (7.9%)</div>
           
             <div class="comment-item">
               <div class="text">他推荐的不一定对，但是他不推荐的一定有门道和大坑等着你</div>
-              <div class="info">@单机游戏狂魔 · 👍 1363</div>
+              <div class="info">@单机游戏狂魔 · 👍 1365</div>
             </div>
             <div class="comment-item">
               <div class="text">曹旺为了给自己贴金，请人给自己写了一本心若菩提，请了连岳等一帮子文人给自己捧场吹捧[doge]</div>
@@ -332,48 +360,40 @@
         </div>
         <div class="cluster-card" style="border-left: 4px solid #3498db;">
           <h4>对比讨论</h4>
-          <div class="stat">35 条 (22.4%)</div>
+          <div class="stat">37 条 (19.6%)</div>
           
             <div class="comment-item">
               <div class="text">浙大一年380亿，中大一年210亿，深大一年70亿，福耀科大一年8亿，曹今年还要各院系自负盈亏[滑稽][滑稽][滑稽]</div>
-              <div class="info">@Pffun · 👍 1967</div>
+              <div class="info">@Pffun · 👍 1972</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">有钱盖学校敬天爱人，没钱提高员工福利甚至不发工资，曹德旺是懂爱人的。</div>
+              <div class="info">@人类最后的大希望 · 👍 1495</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">学生也是绝了，为了包就业600分来这种民办，不如去双非一本学电气计算机[笑哭]</div>
+              <div class="info">@煎豉 · 👍 900</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">福耀玻璃职业技术学院</div>
+              <div class="info">@超䨻科技 · 👍 622</div>
             </div>
             <div class="comment-item">
               <div class="text">什么福耀科大，其实就是福耀技工</div>
-              <div class="info">@江南的雪2011 · 👍 615</div>
+              <div class="info">@江南的雪2011 · 👍 617</div>
+            </div>
+            <div class="comment-item">
+              <div class="text">曹德旺这应该是想打造对口自己企业内部岗位的人才培训基地吧？</div>
+              <div class="info">@人民路退隐の传说牛郎 · 👍 521</div>
             </div>
             <div class="comment-item">
               <div class="text">能说出：工资不能太高，不然会影响其他企业发展。这种话的人，竟然还有人信他，你还不如信他是秦始皇，最多被骗钱，这个可是被骗几十年的前途，如果是我，直退学重考，还来得及。</div>
-              <div class="info">@李枝峰 · 👍 480</div>
+              <div class="info">@李枝峰 · 👍 486</div>
             </div>
             <div class="comment-item">
               <div class="text">985几十年后也是985
 曹德旺几十年后不知道在不在</div>
               <div class="info">@井盖侠 · 👍 476</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">这学校快笑飞我了，我在的学校每年经费140亿左右，南科大50亿多，西湖大学靠着全社会托举也有十亿多，而福耀要开始逐步自负盈亏[歪嘴]在他风评彻底烂完之前，我看到最离谱的是把他和中科大相媲美，实则中科大路过发现自己鞋底痒痒的[doge]</div>
-              <div class="info">@FFF团团长六代目 · 👍 423</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">清华？不去！
-北大？不去！
-俺就要上福耀科大！</div>
-              <div class="info">@莫名YZ · 👍 323</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">这事儿但凡了解一点的人都能意识到这个事情
-那就是一个大学上很烧钱的，工科，医学，甚至农学，甚至做实验的文理科，都很烧钱
-说句不好听的，你给韦神一顿两个馒头一瓶水，虽然不符合人道主义，但他该研究出来ns方程照样能研究出来ns方程
-但工科就是不烧钱就出不来成果，甚至烧钱了也不一定出得来
-福耀科技大学号称要搞工科，甚至曹旺先生介绍要搞深度产学研，这是更烧钱的！
-产学研需要很多很多的资金，光是招揽人才就得招揽两样，理论专精的教授和有丰富工作经验的大厂工程师，缺一不可
-同时，因为做的都是最前沿的东西，失败率也会比不产学研的高，因为普通科研只要搞出来有趣的有新意的东西就行，但产学研还得考虑研究成果能不能大</div>
-              <div class="info">@lastdance最后一舞 · 👍 314</div>
-            </div>
-            <div class="comment-item">
-              <div class="text">王树国，福耀科技大学校长，西安交通大学原校长（2014-2024），哈尔滨工业大学原原校长（2002-2014）[doge]</div>
-              <div class="info">@GHTHBD · 👍 285</div>
             </div>
         </div>
   </div>
